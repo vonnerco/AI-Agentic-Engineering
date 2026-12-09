@@ -1,4 +1,4 @@
-<!-- Edited A.I Engineering Project.md to adhere to Cox's 2026 Data Governance Security, Compliance and Governance -->
+<!-- Edited A.I Engineering Project.md to adhere to Cox's 2026 Data Governance Protocols, Security, Compliance and Governance -->
 # 🏥 Project: AI Healthcare Data Unification Platform
 
 ## 🎯 Project Overview

@@ -15,6 +15,9 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 | [0 langchain.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langchain.md)                                     | [README](#0-langchainmd)              |
 | [0 langgraph.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
 | [0 Agentic AI Security.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20Agentic%20AI%20Security.md)                    | [README](#agentic-ai-securitymd)      |
+| [AWS Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AWS%20Development.md)                               | [README](#aws-developmentmd)          |
+| [Azure Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Azure%20Development.md)                         | [README](#azure-developmentmd)        |
+| [GCP Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/GCP%20Development.md)                             | [README](#gcp-developmentmd)          |
 | [AI Models.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Models.md)                                        | [README](#1-ai-modelsmd)              |
 | [AI Solutions.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md)                                  | [README](#2-ai-solutionsmd)           |
 | [AI Engineering Overview.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Engineering.md)                    | [README](#3-ai-engineeringmd)         |
@@ -26,6 +29,66 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 ---
 
 ## 📋 Repository Overview
+
+### <a id="aws-developmentmd"></a>
+
+<details>
+<summary>AWS Development.md</summary>
+
+[AWS Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AWS%20Development.md)
+
+**AWS Orchestration Reference — Cox Automotive (CAI)**
+
+* Architecture and delivery model for AI/ML workloads on AWS (Bedrock, OpenSearch, Step Functions)
+* Hallucination monitoring and grounding signals per stage
+* Release gates that block promotion on quality regressions
+* Latency, token-budget and cost guardrails for agent traffic
+
+[Back to Top](#top)
+
+</details>
+
+---
+
+### <a id="azure-developmentmd"></a>
+
+<details>
+<summary>Azure Development.md</summary>
+
+[Azure Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Azure%20Development.md)
+
+**Azure Orchestration Reference — Cox Communications (CCI)**
+
+* Architecture and delivery model on Azure AI Foundry, AI Search and Service Bus
+* Landing-zone and identity patterns (managed identities, Key Vault, private endpoints)
+* Hallucination monitoring and evaluation gates
+* Latency, PTU utilisation and token-spend guardrails
+
+[Back to Top](#top)
+
+</details>
+
+---
+
+### <a id="gcp-developmentmd"></a>
+
+<details>
+<summary>GCP Development.md</summary>
+
+[GCP Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/GCP%20Development.md)
+
+**GCP Orchestration Reference — Cox Media Group (CMG)**
+
+* Architecture and delivery model on Vertex AI, Gemini, BigQuery and Pub/Sub
+* Retrieval access-control tests (zero tenant/brand data leaks)
+* Hallucination monitoring and release gates
+* Vertex/Gemini token pricing plus Cloud Run or GKE compute in cost budgets
+
+[Back to Top](#top)
+
+</details>
+
+---
 
 ### <a id="0-center-of-excellence"></a>
 

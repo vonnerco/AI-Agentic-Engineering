@@ -11,6 +11,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 
 | Section                                                                                                                     | README                                |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| [0 Center of Excellence.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20Center%20of%20Excellence.md)         | [README](#0-center-of-excellence)      |
 | [0 langchain.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langchain.md)                                     | [README](#0-langchainmd)              |
 | [0 langgraph.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
 | [0 Agentic AI Security.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20Agentic%20AI%20Security.md)                    | [README](#agentic-ai-securitymd)      |
@@ -25,6 +26,27 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 ---
 
 ## 📋 Repository Overview
+
+### <a id="0-center-of-excellence"></a>
+
+<details>
+<summary>0 Center of Excellence.md</summary>
+
+[0 Center of Excellence.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20Center%20of%20Excellence.md)
+
+**Agentic AI Center of Excellence**
+
+* Cox's single standards body for agentic AI, serving Cox Automotive (CAI), Cox Communications (CCI) and Cox Media Group (CMG)
+* Centralizes multi-agent architecture, MCP governance, evaluation, and safe agent deployment standards
+* Cloud-neutral standard applied per unit: Bedrock for CAI, Azure AI Foundry for CCI, Vertex AI for CMG
+* Partnered Security CoE standards: DevSecOps, IAM, DLP, incident response, agentic red teaming
+* Impact: 40K+ employees protected, 1.8M+ daily security events, $12M+ annual risk reduction, millions of daily agentic inference calls across eight models
+
+[Back to Top](#top)
+
+</details>
+
+---
 
 ### <a id="agentic-ai-securitymd"></a>
 

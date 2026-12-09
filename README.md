@@ -76,10 +76,11 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 **Model Catalog & Guidance**
 
 * Inventory of recommended models (LLMs, foundation models, specialty models)
-* Prompt engineering vs. fine-tuning with cost, latency, and accuracy tradeoffs
-* Deployment strategies: containerized inference, batching, quantization, autoscaling
-* Monitoring signals: latency, throughput, drift, error & hallucination rates
-* Evaluation checklist: benchmarks, HITL validation, safety guardrails
+* 2026 selection context: routing per task, judge/grading models, context budgeting, open-weight fallbacks
+* Prompt engineering vs. fine-tuning with cost, latency, and accuracy tradeoffs, plus context engineering as a third route
+* Deployment strategies: containerized inference, batching, quantization, autoscaling, gateway, prompt caching
+* Monitoring signals: latency, throughput, drift, error & hallucination rates, token spend per task
+* Evaluation checklist: benchmarks, golden sets, LLM-as-judge rubrics, HITL validation, safety guardrails
 
 [Back to Top](#top)
 
@@ -103,6 +104,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
   * Retrieval-Augmented Generation (RAG) architectures
   * Multi-agent orchestration workflows
   * Real-time and event-driven systems
+* 2026 cost engineering: routing per task, context budgeting, prompt caching, per-run spend ceilings
 * ML Ops metrics, evaluation templates, and rollout strategies
 * Designed for rapid enterprise AI acceleration
 
@@ -122,7 +124,8 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 **Enterprise AI Strategy & Implementation**
 
 * Fortune 500 AI transformation case studies with proven ROI
-* Technology stack: OpenAI GPT-4o, Claude 3.5, LangChain, multi-cloud
+* 2026 agentic stack: model, harness (tools, context, orchestration), and the protocols between them
+* Technology stack: GPT-5.2, Claude 4.5, Gemini 3, LangGraph, LangChain, MCP 2026-07-28, A2A v1.0, AG-UI
 * Industry impact:
 
   * Healthcare: $31M savings
@@ -146,10 +149,11 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 **Multi-Cloud AI Architecture Guide**
 
 * Vendor-agnostic architectures across AWS, Azure, and GCP
+* 2026 agent hosting stack: model gateway, hosted agent runtime, sandboxed tools, OTel tracing
 * Databricks-centered orchestration and analytics
 * Workload-based service selection matrix
-* Cost optimization strategies achieving 30–50% savings
-* Security, governance, and compliance automation frameworks
+* Cost optimization strategies achieving 30–50% savings, plus agent token/routing controls
+* Security, governance, and compliance automation frameworks, including the OWASP Agentic Top 10
 
 [Back to Top](#top)
 
@@ -188,6 +192,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 **AI Engineering Talent**
 
 * Searchable directory of AI, Data, and Software Engineering capabilities
+* Agentic AI skills added for 2026: LangGraph, LangChain, MCP, A2A, AG-UI, agent harness, evaluation, observability
 * Structured fields include:
 
   * Technical skills and seniority
@@ -225,7 +230,8 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
   * 94% complete patient profiles
   * $31M cost savings
   * 847× processing speed improvement
-* Architecture: AWS Bedrock, Claude 3.5, RAG, multi-agent systems
+* Architecture: AWS Bedrock, Claude, LangChain orchestration, RAG, stateful multi-agent workflows
+* 2026 lens: what the build would look like as a LangGraph harness with MCP tools and per-node evaluation
 
 [Back to Top](#top)
 

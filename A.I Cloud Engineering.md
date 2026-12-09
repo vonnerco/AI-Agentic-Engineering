@@ -1,19 +1,40 @@
 # ☁️ Multi-Cloud AI Architecture - Enterprise Implementation Guide
 
-[![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/A.I%20Cloud%20Consulting.md#-aws-aiml-architecture)
-[![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/A.I%20Cloud%20Consulting.md#-azure-aiml-architecture)
-[![GCP](https://img.shields.io/badge/GCP-34A853?style=for-the-badge&logo=googlecloud&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/A.I%20Cloud%20Consulting.md)
-[![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/A.I%20Cloud%20Consulting.md)
+[![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md#-aws-aiml-architecture)
+[![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md#-azure-aiml-architecture)
+[![GCP](https://img.shields.io/badge/GCP-34A853?style=for-the-badge&logo=googlecloud&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md#-gcp-aiml-architecture)
+[![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md#-databricks-unified-orchestration)
 
 ## 🎯 Executive Overview
 
 **Strategic Vision**: Implement vendor-agnostic AI/ML infrastructure across AWS, Azure, and GCP with Databricks as the unified orchestration layer, enabling enterprise resilience, cost optimization, and best-of-breed service selection.
 
+**2026 shift:** the cloud is no longer only hosting models — it hosts the **agent harness**. What changed this cycle is that the managed platforms converged on the same primitives: a model gateway, a hosted agent runtime, a serverless sandbox for tool execution, and a trace store. Choosing a cloud in 2026 means choosing an agent runtime, not only a model catalogue.
+
 **Key Benefits**:
-- **Risk Mitigation**: Eliminate single-vendor dependency
-- **Cost Optimization**: Leverage competitive pricing across providers  
-- **Innovation Acceleration**: Access cutting-edge services from all major clouds
-- **Compliance Flexibility**: Meet diverse regulatory requirements globally
+- **Risk Mitigation**: Eliminate single-vendor dependency; route per task instead of per contract
+- **Cost Optimization**: Leverage competitive pricing and prompt caching across providers
+- **Innovation Acceleration**: Access frontier models the week they ship on any of the three clouds
+- **Compliance Flexibility**: Meet diverse regulatory requirements globally, per region and per tenant
+
+---
+
+## 🧭 The 2026 Agent Hosting Stack
+
+<details>
+<summary style="font-size:16px; cursor:pointer;">Click to expand The 2026 Agent Hosting Stack</summary>
+
+| Layer | What it provides | AWS | Azure | GCP |
+|---|---|---|---|---|
+| **Model Gateway** | One endpoint, many models, quotas, failover | Bedrock (Claude, Llama, Nova) | Azure AI Foundry / OpenAI | Vertex AI (Gemini 3) |
+| **Agent Runtime** | Hosted graph/agent execution, sessions, tools | Bedrock Agents / AgentCore-style runtimes | Foundry Agent Service | Vertex AI Agent Engine |
+| **Tool Interface** | MCP server hosting and discovery | Bedrock MCP + Lambda-backed tools | Foundry tools + MCP | Vertex AI extensions / MCP |
+| **Sandbox** | Isolated code and tool execution | Bedrock code-interpreter style sandboxes, Fargate | Container Apps dynamic sessions | Cloud Run jobs / sandboxes |
+| **Memory** | Session and long-term memory stores | DynamoDB + OpenSearch | Cosmos DB + AI Search | Firestore + Vertex Search |
+| **Observability** | Traces, tokens, evaluations | CloudWatch + OpenTelemetry | Azure Monitor + OTel | Cloud Trace + OTel |
+| **Registry / Governance** | Data + model + agent catalogues | Glue / Lake Formation + MCP Registry | Purview + Foundry catalogue | Dataplex + Vertex Model Garden |
+
+</details>
 
 ---
 
@@ -21,12 +42,14 @@
 
 | **Capability** | **AWS Leader** | **Azure Leader** | **GCP Leader** | **Best Practice** |
 |---------------|---------------|-----------------|---------------|------------------|
-| **Foundation Models** | Bedrock | OpenAI Service | Vertex AI | Hybrid deployment |
+| **Foundation Models** | Bedrock | Azure OpenAI / Foundry | Vertex AI | One gateway, routed per task |
+| **Agent Runtime** | Bedrock Agents | Foundry Agent Service | Vertex AI Agent Engine | Keep graph logic portable; runtime is a deployment target |
 | **Data Warehousing** | Redshift | Synapse | BigQuery | Databricks Unity |
 | **Real-time Streaming** | Kinesis | Event Hubs | Pub/Sub | Kafka on Kubernetes |
-| **Vector Search** | OpenSearch | Cognitive Search | Vertex Search | Pinecone multi-cloud |
+| **Vector Search** | OpenSearch | AI Search | Vertex Vector Search | Hybrid keyword + vector |
 | **ML Training** | SageMaker | Azure ML | Vertex AI | Databricks MLflow |
-| **Edge Computing** | IoT Greengrass | IoT Edge | IoT Core | Kubernetes Edge |
+| **Sandboxed Tools** | Fargate / Firecracker | Container Apps sessions | Cloud Run | Network-egress allow-lists |
+| **Edge Computing** | IoT Greengrass | IoT Edge | IoT Edge | Kubernetes Edge |
 
 ---
 
@@ -35,11 +58,11 @@
 ### **Core Foundation Services**
 ```
 AWS Bedrock Ecosystem:
-├── Claude 3.5 Sonnet → Medical document analysis
-├── Llama 2 → Cost-effective inference  
-├── Stable Diffusion → Image generation
-├── Cohere Command → Enterprise RAG
-└── AI21 Jurassic → Long-form content
+├── Claude Opus/Sonnet 4.5 → Planning, coding, long-horizon agent work
+├── Llama 4 → Cost-effective and self-hosted-equivalent inference
+├── Nova / Titan Embeddings → Retrieval and classification
+├── OpenAI-compatible routing → Bedrock as the gateway for every provider
+└── Guardrails → Content filtering and PII handling at the model boundary
 ```
 
 ### **Data & Analytics Stack**
@@ -47,10 +70,20 @@ AWS Bedrock Ecosystem:
 Enterprise Data Lake:
 ├── S3 Data Lake → Petabyte-scale storage
 ├── Lake Formation → Governance & cataloging
-├── Glue ETL → Serverless data transformation  
+├── Glue ETL → Serverless data transformation
 ├── DataZone → Data mesh implementation
 ├── OpenSearch → Vector database + full-text search
-└── Kinesis → Real-time streaming (2.3M events/min)
+└── Kinesis → Real-time streaming
+```
+
+### **Agent Platform**
+```
+Agent Harness on AWS:
+├── Bedrock Agents → Tool-using agents with action groups
+├── Lambda tools → Small, typed tool functions behind an MCP surface
+├── DynamoDB → Session and thread state
+├── Step Functions → Long-running orchestration outside the model loop
+└── CloudWatch + X-Ray → Traces joined through OpenTelemetry
 ```
 
 ### **ML Operations Platform**
@@ -70,12 +103,12 @@ SageMaker Ecosystem:
 
 ### **Cognitive Services Integration**
 ```
-Azure OpenAI Service:
-├── GPT-4o → Advanced reasoning tasks
-├── GPT-4o mini → Cost-effective operations
-├── DALL-E 3 → Image generation
-├── Whisper → Speech-to-text processing
-└── Text-to-Speech → Voice synthesis
+Azure AI Foundry / OpenAI Service:
+├── GPT-5.2 → Advanced reasoning tasks
+├── GPT-5-mini class → Cost-effective operations
+├── Image generation → Visual assets and diagram synthesis
+├── Speech → Speech-to-text and voice synthesis
+└── Foundry Agent Service → Hosted agents with tools and connected data
 ```
 
 ### **Analytics & Data Platform**
@@ -85,19 +118,19 @@ Synapse Analytics Ecosystem:
 ├── Synapse Pipelines → ETL/ELT orchestration
 ├── Dedicated SQL Pools → Data warehousing
 ├── Spark Pools → Big data processing
-├── Cognitive Search → AI-powered search
-└── Purview → Data governance & lineage
+├── AI Search → Hybrid search with semantic ranking
+└── Purview → Data governance, lineage and AI activity auditing
 ```
 
 ### **Machine Learning Platform**
 ```
-Azure ML Studio:
-├── Automated ML → No-code model building
-├── Designer → Visual ML workflows  
-├── Compute Instances → Development environments
+Azure ML + Foundry:
+├── Automated ML → Baseline model building
+├── Designer → Visual ML workflows
+├── Prompt flow / evaluation → Agent and prompt evaluation in the cloud
 ├── Model Registry → Centralized model management
-├── Endpoints → Real-time/batch inference
-└── Responsible AI → Fairness & explainability tools
+├── Managed endpoints → Real-time/batch inference
+└── Responsible AI → Fairness, groundedness and safety evaluations
 ```
 
 ---
@@ -107,12 +140,12 @@ Azure ML Studio:
 ### **Vertex AI Platform**
 ```
 Unified ML Platform:
-├── Vertex AI Workbench → Managed Jupyter notebooks
-├── AutoML → No-code model training
-├── Custom Training → Distributed TensorFlow/PyTorch
-├── Model Garden → Pre-trained model repository  
-├── Prediction → Scalable inference endpoints
-└── Pipelines → Kubeflow-based MLOps
+├── Gemini 3 Pro / Flash → 1M-context multimodal reasoning, and fast cheap tiers
+├── Vertex AI Agent Engine → Managed agent runtime for graphs and tools
+├── Model Garden → Pre-trained model repository (including open weights)
+├── Vector Search → High-throughput embedding search
+├── Pipelines → Kubeflow-based MLOps
+└── Extensions / MCP → Tool surfaces for enterprise APIs
 ```
 
 ### **Data Analytics Stack**
@@ -120,7 +153,7 @@ Unified ML Platform:
 BigQuery Ecosystem:
 ├── BigQuery ML → SQL-based machine learning
 ├── BigQuery BI Engine → In-memory analytics
-├── Data Catalog → Metadata management
+├── Dataplex → Metadata management and governance
 ├── Dataflow → Apache Beam processing
 ├── Pub/Sub → Real-time messaging
 └── Cloud Storage → Object storage with intelligent tiering
@@ -141,6 +174,15 @@ Unity Catalog Governance:
 └── Data Quality → Automated validation rules
 ```
 
+### **Agentic Data Layer**
+```
+Agent-Ready Lakehouse:
+├── Unity Catalog functions → Governed tools the agent can call
+├── Genie / conversational BI → Natural-language analytics over governed data
+├── Serverless SQL → Cheap, fast retrieval for RAG grounding
+└── Model Serving → Embedding and scoring endpoints inside the lakehouse
+```
+
 ### **Cross-Cloud Integration**
 ```
 Multi-Cloud Connectivity:
@@ -155,6 +197,15 @@ Multi-Cloud Connectivity:
 ---
 
 ## 🎨 Advanced UI/UX Technology Stack
+
+### **Agentic Interface Patterns (AG-UI)**
+```
+Agent UI Layer:
+├── Streamed events → text, tool calls, approvals, shared state
+├── Human-in-the-loop → approval card before a write action
+├── State sync → client and agent share structured state, not just messages
+└── Custom rendering → tool results rendered as components, not prose
+```
 
 ### **Modern CSS Architecture**
 ```
@@ -181,7 +232,7 @@ Modern UI Patterns:
 ### **React Ecosystem Integration**
 ```
 Frontend Architecture:
-├── React 18+ → Concurrent rendering, Suspense, automatic batching
+├── React 18+ / 19 → Concurrent rendering, Suspense, transitions
 ├── Next.js App Router → File-based routing with server components
 ├── TypeScript → Advanced type system with generic constraints
 ├── Framer Motion → Advanced animations with gesture recognition
@@ -196,18 +247,30 @@ Frontend Architecture:
 ### **Identity & Access Management**
 ```
 Centralized Identity:
-├── Azure AD → Primary identity provider
+├── Entra ID / Okta → Primary identity provider
 ├── AWS IAM Roles → Cross-account access via OIDC
-├── GCP Service Accounts → Workload identity federation
+├── GCP Workload Identity → Service account federation
+├── Non-Human Identity → Per-agent credentials, scoped tokens, rotation
 ├── Kubernetes RBAC → Consistent cluster security
 ├── Vault/Secrets Manager → Credential management
 └── Zero Trust Architecture → Network security model
 ```
 
+### **Agentic Threat Model (2026)**
+```
+Agentic Risks (OWASP Agentic Top 10):
+├── Goal hijacking → Indirect prompt injection from retrieved content
+├── Memory poisoning → Durable memory carrying attacker intent
+├── Tool poisoning → Malicious or tampered MCP servers and tool descriptions
+├── Supply chain → Models, plugins and agent definitions sourced at runtime
+├── Non-human identity abuse → Over-broad agent tokens
+└── Runaway autonomy → Loops without iteration, cost or approval bounds
+```
+
 ### **Compliance Automation**
 ```
 Regulatory Framework:
-├── EU AI Act → Automated compliance monitoring
+├── EU AI Act → AI agents are not a separate category; AI-system rules and GPAI model duties apply
 ├── GDPR/CCPA → Privacy by design implementation
 ├── HIPAA → Healthcare data protection
 ├── SOX/PCI DSS → Financial compliance
@@ -222,10 +285,17 @@ Regulatory Framework:
 ### **Resource Optimization Matrix**
 | **Workload Type** | **AWS Best Fit** | **Azure Best Fit** | **GCP Best Fit** | **Cost Savings** |
 |------------------|------------------|-------------------|------------------|------------------|
-| **Batch Processing** | EC2 Spot Instances | Azure Batch | Preemptible VMs | 60-80% |
+| **Batch Processing** | EC2 Spot Instances | Azure Batch | Spot VMs | 60-80% |
 | **Real-time ML** | SageMaker | Azure ML | Vertex AI | 40-60% |
 | **Data Warehousing** | Redshift | Synapse | BigQuery | 30-50% |
 | **Container Workloads** | EKS Fargate | AKS | GKE Autopilot | 45-65% |
+| **Agent Traffic** | Prompt caching + cheaper worker routes | Provisioned throughput on the hot model only | Flash-tier models with escalation | 40-70% |
+
+### **Agent Cost Controls**
+* Route by task: worker nodes on cheap models, frontier only for planning and hard cases.
+* Budget context: cap retrieved tokens per node and compact history instead of replaying it.
+* Cache stable prefixes (system prompt, tool schemas) for every turn of a loop.
+* Fail closed on spend: per-user, per-tenant and per-run token ceilings.
 
 ---
 
@@ -234,11 +304,12 @@ Regulatory Framework:
 ### **Phase 1: Foundation (Weeks 1-4)**
 ```
 Infrastructure Setup:
-├── Multi-cloud identity federation (Azure AD + AWS/GCP)
+├── Multi-cloud identity federation (Entra ID + AWS/GCP) and agent identities
 ├── Network connectivity (VPC peering, ExpressRoute, Cloud Interconnect)
 ├── Kubernetes cluster deployment across all clouds
 ├── Databricks workspace configuration
 ├── Security baseline (encryption, access controls, audit logging)
+├── Model gateway (OpenAI-compatible) with quotas and failover
 └── Cost monitoring and alerting setup
 ```
 
@@ -248,26 +319,27 @@ Data Infrastructure:
 ├── Data lake implementation (S3, ADLS Gen2, Cloud Storage)
 ├── Streaming platform deployment (Kafka on Kubernetes)
 ├── ETL pipeline development (Databricks + cloud-native tools)
-├── Vector database setup (Pinecone multi-cloud)
-├── Data governance framework (Unity Catalog + Purview)
+├── Vector database setup (hybrid search per cloud)
+├── Data governance framework (Unity Catalog + Purview/Dataplex)
 └── Data quality and lineage tracking
 ```
 
-### **Phase 3: AI/ML Platform (Weeks 5-8)**
+### **Phase 3: AI/ML and Agent Platform (Weeks 5-8)**
 ```
-ML Operations:
+Agent Operations:
+├── Agent graph runtime (LangGraph or hosted equivalent) with checkpoints
+├── Tool registry exposed over MCP, pinned and reviewed
+├── Sandboxed execution for code tools with egress allow-lists
+├── Evaluation harness with golden sets and per-node assertions
 ├── Model registry and versioning (MLflow)
-├── Training pipeline automation (Vertex AI, SageMaker, Azure ML)
-├── Inference endpoint deployment (multi-cloud load balancing)
-├── A/B testing framework setup
-├── Model monitoring and drift detection
-└── Automated retraining workflows
+├── Model monitoring, drift detection and A/B testing
+└── Automated retraining and prompt-version release workflows
 ```
 
 ### **Phase 4: Production Deployment (Weeks 7-10)**
 ```
 Enterprise Readiness:
-├── Production workload deployment
+├── Production workload deployment behind approval gates
 ├── Performance optimization and tuning
 ├── Disaster recovery and backup strategies
 ├── Compliance validation and audit preparation
@@ -287,11 +359,12 @@ Enterprise Readiness:
 | **Scalability** | Auto-scaling Response | <30 seconds | Load testing |
 | **Security** | Mean Time to Detection | <5 minutes | SIEM analytics |
 | **Recovery** | Mean Time to Recovery | <15 minutes | Incident response |
+| **Agent Quality** | Golden-set pass rate | Held across releases | Evaluation harness |
 
 ### **Business Impact Metrics**
 | **Category** | **Metric** | **Target** | **Business Value** |
 |-------------|------------|------------|-------------------|
-| **Cost Optimization** | Cloud Spend Reduction | 30-50% | Multi-cloud arbitrage |
+| **Cost Optimization** | Cloud + token spend reduction | 30-50% | Multi-cloud arbitrage and routing |
 | **Innovation Speed** | Time to Market | 60% faster | Best-of-breed services |
 | **Risk Mitigation** | Vendor Lock-in Risk | Eliminated | Platform independence |
 | **Compliance** | Audit Success Rate | 100% | Automated compliance |
@@ -315,33 +388,34 @@ Enterprise Readiness:
 ### **Pre-Implementation Requirements**
 - [ ] **Executive Sponsorship** → C-level commitment and budget approval
 - [ ] **Technical Assessment** → Current state architecture analysis
+- [ ] **Agent / Harness Assessment** → What the runtime will own (tools, memory, approvals)
 - [ ] **Skills Assessment** → Team capability evaluation
 - [ ] **Compliance Requirements** → Regulatory constraint mapping
-- [ ] **Security Baseline** → Current security posture audit
+- [ ] **Security Baseline** → Current security posture audit, including agent identities
 
 ### **Phase 1 Deliverables (Weeks 1-4)**
-- [ ] **Identity Federation** → Single sign-on across all clouds
+- [ ] **Identity Federation** → Single sign-on across all clouds, plus agent identities
 - [ ] **Network Architecture** → Secure connectivity establishment
 - [ ] **Kubernetes Clusters** → Container orchestration platform
-- [ ] **Security Framework** → Baseline security controls
+- [ ] **Model Gateway** → Single OpenAI-compatible endpoint with quotas and failover
 - [ ] **Monitoring Setup** → Initial observability implementation
 
 ### **Phase 2 Deliverables (Weeks 3-6)**
 - [ ] **Data Lakes** → Multi-cloud data storage architecture
 - [ ] **Streaming Platform** → Real-time data processing capability
 - [ ] **ETL Pipelines** → Data transformation workflows
-- [ ] **Vector Databases** → AI/ML embedding storage
+- [ ] **Vector Databases** → Hybrid retrieval indexes
 - [ ] **Data Governance** → Unified data catalog and lineage
 
 ### **Phase 3 Deliverables (Weeks 5-8)**
-- [ ] **ML Platform** → Model development and training infrastructure
-- [ ] **Model Registry** → Version control and artifact management
+- [ ] **Agent Runtime** → Graph execution with checkpoints and interrupts
+- [ ] **Tool Registry** → MCP surface, pinned versions, reviewed descriptions
+- [ ] **Evaluation Harness** → Golden sets, judges, regression gates
 - [ ] **Inference Endpoints** → Production model serving
-- [ ] **A/B Testing** → Model performance comparison framework
-- [ ] **Monitoring Integration** → ML-specific observability
+- [ ] **Monitoring Integration** → Agent, ML and cost observability
 
 ### **Phase 4 Deliverables (Weeks 7-10)**
-- [ ] **Production Deployment** → Live system implementation
+- [ ] **Production Deployment** → Live system implementation behind approval gates
 - [ ] **Performance Optimization** → System tuning and optimization
 - [ ] **Disaster Recovery** → Business continuity planning
 - [ ] **Team Training** → Knowledge transfer and upskilling
@@ -350,13 +424,16 @@ Enterprise Readiness:
 ---
 ## 🎯 Next Steps
 
+* Pick the runtime per workload, not per cloud: hosted agent runtime for standard work, self-managed graph runtime where the logic must be portable
+* Put every cloud behind one model gateway so routing and failover are engineering decisions
+* Make the evaluation harness and the approval gates prerequisites for production traffic
+
 ## 📫 Connect & Collaborate
 
 [![Vonnerco](https://img.shields.io/badge/Vonnerco-AI%20Consulting-FF6B6B?style=for-the-badge&logo=robot&logoColor=white)](https://www.vonnerco.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vonnerco/A.I-Consulting)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/corderio-vonner)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering)
 
 ---
 
-*Transforming Enterprise AI through Secure, Scalable, & human-centric AI Engineering solutions.*
-
+*Transforming Enterprise AI through secure, scalable, & human-centric AI Engineering solutions.*

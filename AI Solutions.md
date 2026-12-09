@@ -6,11 +6,11 @@
 
 <!-- ================= QUICK LINKS ================= -->
 
-[![AI in Production](https://img.shields.io/badge/AI%20in%20Production-0A0A0A?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/AI%20Solutions.md#why-this-matters-in-production-ai-applications)
-[![Strategic Development](https://img.shields.io/badge/%20Development-1F6FEB?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/AI%20Solutions.md#-what-ive-designed-developed--deployed-endtoend)
-[![Extraction](https://img.shields.io/badge/⛏️%20EXTRACTION-FF0000?style=for-the-badge&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/AI%20Solutions.md#%EF%B8%8F-extracting-value-from-responses)
-[![Tokens](https://img.shields.io/badge/🪙%20Tokens-FF8C00?style=for-the-badge&logoColor=white&labelColor=FF8C00)](https://github.com/vonnerco/A.I-Consulting/blob/main/AI%20Solutions.md#token-economics-where-engineering-meets-business)
-[![Business Impact](https://img.shields.io/badge/💲%20Business%20Impact-34A853?style=for-the-badge&logoColor=white)](https://github.com/vonnerco/A.I-Consulting/blob/main/AI%20Solutions.md#real-business-cost-impact)
+[![AI in Production](https://img.shields.io/badge/AI%20in%20Production-0A0A0A?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md#why-this-matters-in-production-ai-applications)
+[![Strategic Development](https://img.shields.io/badge/%20Development-1F6FEB?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md#-what-ive-designed-developed--deployed-endtoend)
+[![Extraction](https://img.shields.io/badge/⛏️%20EXTRACTION-FF0000?style=for-the-badge&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md#%EF%B8%8F-extracting-value-from-responses)
+[![Tokens](https://img.shields.io/badge/🪙%20Tokens-FF8C00?style=for-the-badge&logoColor=white&labelColor=FF8C00)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md#token-economics-where-engineering-meets-business)
+[![Business Impact](https://img.shields.io/badge/💲%20Business%20Impact-34A853?style=for-the-badge&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md#real-business-cost-impact)
 
 <!-- ================================================= -->
 
@@ -30,13 +30,30 @@ cost-aware, secure, and scalable.
 
 AI failures in production environments aren't **technical** but **economic**.
 
-Top 3 reasons production AI systems fail:
+Top reasons production AI systems fail:
 
 1. API Token usage grows faster than revenue
 2. LLM responses are verbose instead of simple 
 3. AI model reasons instead of using **[RAG](https://machinelearningplus.com/gen-ai/simple-rag-explained-a-beginners-guide-to-retrieval-augmented-generation/)**
+4. **Agent loops burn budget silently** — a retry, a re-plan or a long context window costs money every turn after the first
+5. **Unbounded autonomy** — no iteration cap, no spend ceiling, no approval gate
  
-> **"*If an AI system is not cost‑aware, it's not production‑ready."**
+> **"*If an AI system is not cost‑aware, it's not production‑ready.*"**
+
+---
+
+## 🧭 What Changed in 2026
+
+<details>
+<summary style="font-size:16px; cursor:pointer;">Click to expand the 2026 cost picture</summary>
+
+* **Cost moved from the model to the harness.** Agent frameworks such as MCP, A2A and AG-UI standardised the plumbing; the spend now sits in tool calls, retries, context re-sends and evaluation runs, not only in model choice.
+* **Routing replaced procurement.** A cheap model answers the easy 90%, a frontier model handles the hard 10%, and a small model judges the output.
+* **Context is the dominant input cost.** Every turn of an agent loop re-sends the history; caching stable prefixes and compacting older turns cuts spend more than swapping models.
+* **Prompt and context engineering replaced most fine-tuning** for quality gains — cheaper to iterate, faster to ship.
+* **Agents get budgeted like any other service:** per-user, per-tenant and per-run token ceilings, alerting on anomalies, and a hard stop instead of a surprise invoice.
+
+</details>
 
 ---
 
@@ -47,7 +64,8 @@ Top 3 reasons production AI systems fail:
 * Virtual environment isolation
 * Dependency pinning for deterministic builds
 * Secure environment variable management
-* Cross-cloud integrations **[AWS, Azure, GCP](https://github.com/vonnerco/A.I-Consulting/blob/main/A.I%20Cloud%20Consulting.md)**
+* Cross-cloud integrations **[AWS, Azure, GCP](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md)**
+* One OpenAI-compatible gateway in front of every provider, so routing and quotas live in one place
 
 
 ### ✅ LLM Model Fundamentals
@@ -55,7 +73,8 @@ Top 3 reasons production AI systems fail:
 * Understanding LLM costs at token level
 * Correct client initialization
 * Environment‑based authentication
-* Model selection based on **[cost vs capability](https://github.com/vonnerco/A.I-Consulting/blob/main/AI%20Models.md)**
+* Model selection based on **[cost vs capability](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Models.md)**
+* Routing table per task: planner, worker, judge, embedder
 
 
 ### ✅ Chat Completion Architecture
@@ -63,7 +82,8 @@ Top 3 reasons production AI systems fail:
 * Message structure (`system`, `user`, `assistant`)
 * Role‑based instruction design
 * Deterministic prompt construction  
-* Vector DB integration with **[MCP](https://github.com/vonnerco/A.I-Consulting/blob/main/MCP.md)**
+* Vector DB integration with **[MCP](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20MCP%20Engineering.md)**
+* Typed tool schemas and structured outputs instead of free-form prose
 
 
 ---
@@ -123,6 +143,14 @@ This leads to a critical insight:
 
 > **Uncontrolled output verbosity is the fastest way to blow up AI spend.**
 
+### But in an agent, input is what actually multiplies
+
+```text
+agent cost ≈ Σ over turns (context tokens × price_in) + Σ (output tokens × price_out) + tool call costs
+```
+
+Ten turns of a 20k-token context is 200k input tokens for one task. Compacting, caching and scoping the context is usually a larger saving than changing the model.
+
 ---
 
 ## How I Engineer for Token Efficiency
@@ -134,12 +162,21 @@ This leads to a critical insight:
 * Reuse system prompts across sessions
 * Strip unnecessary natural language
 
+### 🔹 Context Engineering
+
+* Retrieve a precise window, not the whole corpus
+* Compact or summarise older turns instead of replaying them
+* Cache stable prefixes (system prompt, tool schemas) across calls
+* Keep memory typed and expiring, so stale facts do not accumulate
+
 ### 🔹 Agent Design
 
 * Prefer retrieval over reasoning
 * Gate model calls behind confidence checks
 * Use short‑context decision models
 * Chain calls only when strictly required
+* Cap iterations, tool calls and retries per run
+* Route worker nodes to cheaper models, escalate only when the evaluator flags it
 
 ### 🔹 Output Control
 
@@ -147,6 +184,12 @@ This leads to a critical insight:
 * Structured outputs instead of prose
 * Task‑focused answers
 * No "nice‑to‑have" verbosity
+
+### 🔹 Spend Controls
+
+* Per-user / per-tenant / per-run token ceilings with a hard stop
+* Alerts on cost per completed task, not just total spend
+* Trace accounting so every expensive run can be explained
 
 ---
 
@@ -201,6 +244,7 @@ You’ve demonstrated mastery of:
 * ✅ Model & role selection
 * ✅ Response object traversal
 * ✅ Token accounting & cost reasoning
+* ✅ Context budgeting and agent spend controls
 
 This is the **exact foundation** required to:
 

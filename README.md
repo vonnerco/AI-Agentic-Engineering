@@ -13,6 +13,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
 | [0 langchain.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langchain.md)                                     | [README](#0-langchainmd)              |
 | [0 langgraph.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
+| [Agentic AI Security.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Agentic%20AI%20Security.md)                    | [README](#agentic-ai-securitymd)      |
 | [AI Models.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Models.md)                                        | [README](#1-ai-modelsmd)              |
 | [AI Solutions.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md)                                  | [README](#2-ai-solutionsmd)           |
 | [AI Engineering Overview.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Engineering.md)                    | [README](#3-ai-engineeringmd)         |
@@ -24,6 +25,27 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 ---
 
 ## 📋 Repository Overview
+
+### <a id="agentic-ai-securitymd"></a>
+
+<details>
+<summary>Agentic AI Security.md</summary>
+
+[Agentic AI Security.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Agentic%20AI%20Security.md)
+
+**Agentic AI Security & DevSecOps Guardrails**
+
+* Defense layers: code and supply chain, runtime guardrails, agent-specific controls, observe and respond
+* CI/CD gates: SAST, secret scanning, SCA/SBOM, container and IaC scanning, prompt red-team, evaluation, signed artifacts
+* Threat model mapped to the OWASP Agentic Top 10 (goal hijacking, memory poisoning, tool poisoning, NHI abuse)
+* Regression testing: golden sets, per-node assertions, adversarial suites, MCP/A2A contract tests, checkpoint replay
+* Standard frameworks and tools: NIST AI RMF, ISO/IEC 42001, MITRE ATLAS, SLSA/Sigstore, Promptfoo, Garak, PyRIT, OPA
+
+[Back to Top](#top)
+
+</details>
+
+---
 
 ### <a id="0-langchainmd"></a>
 

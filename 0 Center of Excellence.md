@@ -19,9 +19,9 @@ The Agentic AI Center of Excellence is Cox's single standards body for agentic A
 
 | Business unit | Short | Primary AI services | Reference |
 |---|---|---|---|
-| Cox Automotive | **CAI** | AWS AI services | [AWS Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AWS%20Development.md) |
-| Cox Communications | **CCI** | Azure AI services | [Azure Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Azure%20Development.md) |
-| Cox Media Group | **CMG** | Google Cloud (GCP) AI services | [GCP Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/GCP%20Development.md) |
+| [Cox Automotive](https://www.coxautoinc.com/) | **CAI** | AWS AI services | [AWS Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AWS%20Development.md) |
+| [Cox Communications](https://www.cox.com/) | **CCI** | Azure AI services | [Azure Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Azure%20Development.md) |
+| [Cox Media Group](https://www.coxmediagroup.com/) | **CMG** | Google Cloud (GCP) AI services | [GCP Development.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/GCP%20Development.md) |
 
 The CoE standard is cloud-neutral; each unit consumes it through its own cloud-native service set (Bedrock/Nova, Azure AI Foundry, Vertex AI).
 

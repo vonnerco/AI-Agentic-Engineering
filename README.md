@@ -10,15 +10,15 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 
 | Section                                                                                                                     | README                                |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| [0 langchain.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langchain.md)                                     | [README](#0-langchainmd)              |
-| [0 langgraph.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
-| [AI Models.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Models.md)                                        | [README](#1-ai-modelsmd)              |
-| [AI Solutions.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Solutions.md)                                  | [README](#2-ai-solutionsmd)           |
-| [AI Engineering Overview.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Engineering.md)                    | [README](#3-ai-engineeringmd)         |
-| [AI Cloud Engineering.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Cloud%20Engineering.md)               | [README](#4-ai-cloud-engineeringmd)   |
-| [AI MCP Engineering](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20MCP%20Engineering.md)                       | [README](#5-ai-mcp-engineeringmd)     |
-| [AI, Data & Software Engineering Skills](https://github.com/vonnerco/A.I-Engineering/blob/main/Technical%20Competencies.md) | [README](#6-technical-competenciesmd) |
-| [AI Engineering Project.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Engineering%20Project.md)           | [README](#7-ai-engineering-projectmd) |
+| [0 langchain.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langchain.md)                                     | [README](#0-langchainmd)              |
+| [0 langgraph.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
+| [AI Models.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Models.md)                                        | [README](#1-ai-modelsmd)              |
+| [AI Solutions.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md)                                  | [README](#2-ai-solutionsmd)           |
+| [AI Engineering Overview.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Engineering.md)                    | [README](#3-ai-engineeringmd)         |
+| [AI Cloud Engineering.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md)               | [README](#4-ai-cloud-engineeringmd)   |
+| [AI MCP Engineering](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20MCP%20Engineering.md)                       | [README](#5-ai-mcp-engineeringmd)     |
+| [AI, Data & Software Engineering Skills](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Technical%20Competencies.md) | [README](#6-technical-competenciesmd) |
+| [AI Engineering Project.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Engineering%20Project.md)           | [README](#7-ai-engineering-projectmd) |
 
 ---
 
@@ -29,7 +29,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>0 langchain.md</summary>
 
-[0 langchain.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langchain.md)
+[0 langchain.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langchain.md)
 
 **LangChain Engineering Overview**
 
@@ -50,7 +50,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>0 langgraph.md</summary>
 
-[0 langgraph.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langgraph.md)
+[0 langgraph.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/0%20langgraph.md)
 
 **LangGraph Engineering Overview**
 
@@ -71,7 +71,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI Models.md</summary>
 
-[AI Models.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Models.md)
+[AI Models.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Models.md)
 
 **Model Catalog & Guidance**
 
@@ -92,7 +92,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI Solutions.md</summary>
 
-[AI Solutions.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Solutions.md)
+[AI Solutions.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20Solutions.md)
 
 **AI Solutions Catalog & Best Practices**
 
@@ -117,7 +117,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI Engineering Overview.md</summary>
 
-[AI Engineering Overview.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Engineering%20Overview.md)
+[AI Engineering Overview.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Engineering%20Overview.md)
 
 **Enterprise AI Strategy & Implementation**
 
@@ -141,7 +141,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI Cloud Engineering.md</summary>
 
-[AI Cloud Engineering.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Cloud%20Engineering.md)
+[AI Cloud Engineering.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Cloud%20Engineering.md)
 
 **Multi-Cloud AI Architecture Guide**
 
@@ -162,7 +162,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI MCP Engineering.md</summary>
 
-[AI MCP Engineering.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20MCP%20Engineering.md)
+[AI MCP Engineering.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/AI%20MCP%20Engineering.md)
 
 **AI MCP Engineering Overview**
 
@@ -193,7 +193,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI, Data & Software Engineering Skills</summary>
 
-[AI, Data & Software Engineering Skills](https://github.com/vonnerco/A.I-Engineering/blob/main/Technical%20Competencies.md)
+[AI, Data & Software Engineering Skills](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/Technical%20Competencies.md)
 
 **AI Engineering Talent**
 
@@ -219,7 +219,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 <details>
 <summary>AI Engineering Project.md</summary>
 
-[AI Engineering Project.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Engineering%20Project.md)
+[AI Engineering Project.md](https://github.com/vonnerco/AI-Agentic-Engineering/blob/main/A.I%20Engineering%20Project.md)
 
 **Healthcare Data Unification Case Study**
 
@@ -255,7 +255,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 
 [![Vonnerco](https://img.shields.io/badge/Vonnerco-AI%20Engineering-FF6B6B?style=for-the-badge\&logo=robot\&logoColor=white)](https://www.vonnerco.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/vonnerco/A.I-Engineering)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/vonnerco/AI-Agentic-Engineering)
 
 ---
 

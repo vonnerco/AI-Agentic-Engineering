@@ -10,6 +10,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 
 | Section                                                                                                                     | README                                |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| [0 langgraph.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
 | [AI Models.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Models.md)                                        | [README](#1-ai-modelsmd)              |
 | [AI Solutions.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Solutions.md)                                  | [README](#2-ai-solutionsmd)           |
 | [AI Engineering Overview.md](https://github.com/vonnerco/A.I-Engineering/blob/main/A.I%20Engineering.md)                    | [README](#3-ai-engineeringmd)         |
@@ -21,6 +22,27 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 ---
 
 ## 📋 Repository Overview
+
+### <a id="0-langgraphmd"></a>
+
+<details>
+<summary>0 langgraph.md</summary>
+
+[0 langgraph.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langgraph.md)
+
+**LangGraph Engineering Overview**
+
+* Stateful agent graphs: typed state, checkpointing, and resumable runs
+* Orchestration patterns: supervisor/workers, parallel fan-out, bounded reflection loops
+* Human-in-the-loop interrupts and approval gates for destructive tools
+* Trace-first debugging: replay a run node by node to isolate retrieval and context faults
+* Evaluation gates: per-node assertions, golden sets, and regression checks before rollout
+
+[Back to Top](#top)
+
+</details>
+
+---
 
 ### <a id="1-ai-modelsmd"></a>
 

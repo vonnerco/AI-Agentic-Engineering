@@ -1,4 +1,4 @@
-<!-- Edited Technical Competencies.md to adhere to Cox's 2026 Data Governance Protocols, Security, Compliance and Governance -->
+<!-- Edited Technical Competencies.md to adhere to Cox's 2026 public Agentic AI Governance -->
 # AI Engineering Talent 
 
 ## Core Technical Specialties

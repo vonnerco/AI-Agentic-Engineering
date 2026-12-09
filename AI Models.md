@@ -1,4 +1,4 @@
-<!-- Edited AI Models.md to adhere to Cox's 2026 Data Governance Protocols, Security, Compliance and Governance -->
+<!-- Edited AI Models.md to adhere to Cox's 2026 public Agentic AI Governance -->
 ## 📑 Table of Contents
 
 Use the links below to navigate directly to the section you are interested in.

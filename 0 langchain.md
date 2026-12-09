@@ -1,4 +1,4 @@
-<!-- Edited 0 langchain.md to adhere to Cox's 2026 Data Governance Protocols, Security, Compliance and Governance -->
+<!-- Edited 0 langchain.md to adhere to Cox's 2026 public Agentic AI Governance -->
 # 🦜 LangChain Engineering
 
 [![LangChain](https://img.shields.io/badge/LangChain-LLM%20Applications-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://python.langchain.com/docs/)

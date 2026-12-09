@@ -1,4 +1,4 @@
-<!-- Edited README.md to adhere to Cox's 2026 Data Governance Protocols, Security, Compliance and Governance -->
+<!-- Edited README.md to adhere to Cox's 2026 public Agentic AI Governance -->
 # 🚀 AI Engineering
 
 Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 500 companies.

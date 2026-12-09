@@ -1,24 +1,24 @@
 <!-- Edited AWS Development.md to adhere to Cox's 2026 public Agentic AI Governance -->
 # AWS Orchestration Reference
 
-**Sections:** ● [Contents](#contents) · ▲ [Scope](#scope) · ■ [1. Architecture and Delivery](#1-architecture-and-delivery) · ◆ [2. Hallucination Monitoring](#2-hallucination-monitoring) · ★ [3. Release Gates](#3-release-gates)
+Contents  ·  Scope  ·  1. Architecture and Delivery  ·  2. Hallucination Monitoring  ·  3. Release Gates
 
 Reference for orchestrating AI/ML workloads on AWS at Cox Automotive: the architecture and delivery model, hallucination monitoring, and the release gates that block promotion.
 
-## [●](#contents "Contents")&nbsp;Contents&nbsp;[↑](#aws-orchestration-reference "Click to navigate to the top of the file")&nbsp;[↓](#scope "Jump to the next section")&nbsp;[▲](#scope "Scope")&nbsp;[■](#1-architecture-and-delivery "1. Architecture and Delivery")&nbsp;[◆](#2-hallucination-monitoring "2. Hallucination Monitoring")&nbsp;[★](#3-release-gates "3. Release Gates")
+## Contents
 
 | § | Section | § | Section |
 |---|---|---|---|
-| 1 | [Architecture and Delivery](#1-architecture-and-delivery) | 2 | [Hallucination Monitoring](#2-hallucination-monitoring) |
-| 3 | [Release Gates](#3-release-gates) | | |
+| 1 | Architecture and Delivery | 2 | Hallucination Monitoring |
+| 3 | Release Gates | | |
 
-## [▲](#scope "Scope")&nbsp;Scope&nbsp;[↑](#aws-orchestration-reference "Click to navigate to the top of the file")&nbsp;[↓](#1-architecture-and-delivery "Jump to the next section")&nbsp;[●](#contents "Contents")&nbsp;[■](#1-architecture-and-delivery "1. Architecture and Delivery")&nbsp;[◆](#2-hallucination-monitoring "2. Hallucination Monitoring")&nbsp;[★](#3-release-gates "3. Release Gates")
+## Scope
 
 - Cox Automotive (CAI) - AWS
 - Step Functions, EventBridge
 - Architecture, Infrastructure, Development, Deployment, Monitoring
 
-## [■](#1-architecture-and-delivery "1. Architecture and Delivery")&nbsp;1. Architecture and Delivery&nbsp;[↑](#aws-orchestration-reference "Click to navigate to the top of the file")&nbsp;[↓](#2-hallucination-monitoring "Jump to the next section")&nbsp;[●](#contents "Contents")&nbsp;[▲](#scope "Scope")&nbsp;[◆](#2-hallucination-monitoring "2. Hallucination Monitoring")&nbsp;[★](#3-release-gates "3. Release Gates")
+## 1. Architecture and Delivery
 
 **Architecture**
 - **EventBridge** is the event backbone. Producers (listing updates, pricing events, S3 uploads, vehicle valuation requests) publish to custom buses. Rules route by event pattern, with schema registry and cross-account buses for multi-account isolation.
@@ -47,7 +47,7 @@ Reference for orchestrating AI/ML workloads on AWS at Cox Automotive: the archit
 - **ML and LLM:** SageMaker Model Monitor for data and model drift, plus an eval or observability layer (e.g., Arize) for LLM quality.
 - Define SLOs, route alerts via SNS to PagerDuty, and keep CloudTrail and Config for audit.
 
-## [◆](#2-hallucination-monitoring "2. Hallucination Monitoring")&nbsp;2. Hallucination Monitoring&nbsp;[↑](#aws-orchestration-reference "Click to navigate to the top of the file")&nbsp;[↓](#3-release-gates "Jump to the next section")&nbsp;[●](#contents "Contents")&nbsp;[▲](#scope "Scope")&nbsp;[■](#1-architecture-and-delivery "1. Architecture and Delivery")&nbsp;[★](#3-release-gates "3. Release Gates")
+## 2. Hallucination Monitoring
 
 > **Asked:** LLM output is hallucinating - what do I do in monitoring?
 
@@ -72,7 +72,7 @@ Reference for orchestrating AI/ML workloads on AWS at Cox Automotive: the archit
 
 **In your Step Functions design:** add an evaluation state after generation. A Choice state routes pass → respond and fail → fallback or human review via `.waitForTaskToken`, and EventBridge publishes failed-eval events for alerting and dataset capture.
 
-## [★](#3-release-gates "3. Release Gates")&nbsp;3. Release Gates&nbsp;[↑](#aws-orchestration-reference "Click to navigate to the top of the file")&nbsp;[●](#contents "Contents")&nbsp;[▲](#scope "Scope")&nbsp;[■](#1-architecture-and-delivery "1. Architecture and Delivery")&nbsp;[◆](#2-hallucination-monitoring "2. Hallucination Monitoring")
+## 3. Release Gates
 
 > **Asked:** When evaluating infrastructure, what are the concise metrics I gate releasing on - groundedness, tool calls, or anything Cox Automotive / AutoTrader specific?
 

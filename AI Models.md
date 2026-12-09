@@ -156,4 +156,3 @@ Use the links below to navigate directly to the section you are interested in.
 * Pricing is indicative based on typical API tiers, market trends & US region.
 * Context window estimates are based on public specs and LLM benchmarks.
 * Self-hosted/open-source options do not charge token fees but require infrastructure.
-

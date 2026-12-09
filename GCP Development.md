@@ -3,6 +3,8 @@
 
 Reference for orchestrating AI/ML workloads on Google Cloud Platform at Cox Media Group (CMG): the architecture and delivery model, hallucination monitoring, and the release gates that block promotion.
 
+Contents  ·  Scope  ·  1. Architecture and Delivery  ·  2. Hallucination Monitoring  ·  3. Release Gates
+
 ## Contents
 
 | § | Section | § | Section |

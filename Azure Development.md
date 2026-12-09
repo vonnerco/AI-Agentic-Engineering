@@ -3,6 +3,8 @@
 
 Reference for orchestrating AI/ML workloads on Azure at Cox Communications (CCI): the architecture and delivery model, hallucination monitoring, and the release gates that block promotion.
 
+Contents  ·  Scope  ·  1. Architecture and Delivery  ·  2. Hallucination Monitoring  ·  3. Release Gates
+
 ## Contents
 
 | § | Section | § | Section |
@@ -16,7 +18,7 @@ Reference for orchestrating AI/ML workloads on Azure at Cox Communications (CCI)
 - Service Bus, Event Grid
 - Architecture, Infrastructure, Development, Deployment, Monitoring
 
-## [↑](#contents "Back to contents")&nbsp;1. Architecture and Delivery&nbsp;[↓](#2-hallucination-monitoring "Next section")
+## 1. Architecture and Delivery
 
 **Architecture**
 - **Event Grid** is the fan-out backbone: system topics for resource events (blob created, resource health) and custom topics for domain events (order changes, billing events, network alarms). Filters route by event type and subject. Event Grid notifies; it does not guarantee processing, so pair it with a queue for anything that must not be dropped.
@@ -46,7 +48,7 @@ Reference for orchestrating AI/ML workloads on Azure at Cox Communications (CCI)
 - **ML and LLM:** Azure ML model monitoring for data and model drift, plus Foundry evaluations or an observability layer (e.g., Arize) for LLM quality.
 - Define SLOs, route alerts through action groups to PagerDuty, and keep the Activity Log and diagnostic settings for audit.
 
-## [↑](#contents "Back to contents")&nbsp;2. Hallucination Monitoring&nbsp;[↓](#3-release-gates "Next section")
+## 2. Hallucination Monitoring
 
 > **Asked:** LLM output is hallucinating - what do I do in monitoring?
 
@@ -71,7 +73,7 @@ Reference for orchestrating AI/ML workloads on Azure at Cox Communications (CCI)
 
 **In your Durable Functions design:** add an evaluation activity after generation. A branch routes pass to the response and fail to a fallback or human review through `WaitForExternalEvent`, and Event Grid publishes failed-eval events for alerting and dataset capture.
 
-## [↑](#contents "Back to contents")&nbsp;3. Release Gates
+## 3. Release Gates
 
 > **Asked:** When evaluating infrastructure, what are the concise metrics I gate releasing on - groundedness, tool calls, or anything Cox Communications / Azure specific?
 

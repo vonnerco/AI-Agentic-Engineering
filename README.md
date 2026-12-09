@@ -166,21 +166,11 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 
 **AI MCP Engineering Overview**
 
-* Engineering framework for managing context in advanced AI systems
-* Enables safe, traceable, multi-turn interactions across agents and services
-* Core components:
-
-  * Session identifiers
-  * Turn-by-turn conversation history
-  * Retrieval metadata and provenance
-  * Token-budget controls
-  * Context retention and expiration policies
-* Design patterns:
-
-  * Chunking and summarization
-  * Vector-based retrieval
-  * Progressive context compression
-* Built for secure, scalable, production-grade agent orchestration
+* Current specification (2026-07-28): stateless JSON-RPC requests, no session handshake
+* Capabilities, protocol version and client info travel in `_meta` on every request; `server/discover` advertises versions and identity
+* Tools, resources and prompts stay the server features; Multi Round-Trip Requests replace server-initiated calls
+* `subscriptions/listen` replaces the GET endpoint and `resources/subscribe`; Tasks, Apps, Skills, Auth and Events are opt-in extensions
+* Engineering focus: authorization extensions, explicit server-minted handles, `_meta` trace context, and audited write tools
 
 [Back to Top](#top)
 

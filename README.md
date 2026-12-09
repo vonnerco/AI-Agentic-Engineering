@@ -10,6 +10,7 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 
 | Section                                                                                                                     | README                                |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| [0 langchain.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langchain.md)                                     | [README](#0-langchainmd)              |
 | [0 langgraph.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langgraph.md)                                     | [README](#0-langgraphmd)              |
 | [AI Models.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Models.md)                                        | [README](#1-ai-modelsmd)              |
 | [AI Solutions.md](https://github.com/vonnerco/A.I-Engineering/blob/main/AI%20Solutions.md)                                  | [README](#2-ai-solutionsmd)           |
@@ -22,6 +23,27 @@ Enterprise AI/ML transformation solutions delivering 250%+ ROI across Fortune 50
 ---
 
 ## 📋 Repository Overview
+
+### <a id="0-langchainmd"></a>
+
+<details>
+<summary>0 langchain.md</summary>
+
+[0 langchain.md](https://github.com/vonnerco/A.I-Engineering/blob/main/0%20langchain.md)
+
+**LangChain Engineering Overview**
+
+* Composable chains: prompt templates, LCEL pipelines, typed output parsers
+* Retrieval discipline: loaders, chunking, embeddings, hybrid search, metadata filters
+* Provider abstraction across Bedrock, Claude, Azure OpenAI, and other model backends
+* Trace-first operation: prompt versions, retrieved chunks, token spend, and latency per run
+* Evaluation gates: retrieval precision, groundedness, cost per answer before release
+
+[Back to Top](#top)
+
+</details>
+
+---
 
 ### <a id="0-langgraphmd"></a>
 

@@ -28,6 +28,29 @@ graph LR
 
 ---
 
+## 🚪 MCP Gateway & 2026 Agentic Context
+
+The gateway is where MCP becomes governable at enterprise scale. The 2026-07-28 stateless revision removes sticky sessions, so a gateway can sit at the edge as the single control plane for discovery, auth, tenancy, observability, and release gates.
+
+| Agent requirement | Gateway control |
+|---|---|
+| Least-privilege tools | OAuth 2.0 / client-credentials and enterprise-managed auth; per-request capability and tool scopes |
+| Horizontal scale | Stateless replicas behind a load balancer; retries without session affinity |
+| Audit and trace | `_meta` trace context (`traceparent` / `tracestate` / `baggage`), per-request log level, immutable request/response logs |
+| Release safety | `server/discover` manifests, version and capability drift checks, MRTR approval gates for write tools |
+| Multi-tenant isolation | Tenant and tool routing, quotas, rate limits, and explicit server-minted handles |
+
+### 📌 Why MCP Is a 2026 Development Priority
+
+- **The 2026 agent stack separates the model, the harness, and the protocol.** The harness owns tools, context, orchestration and evaluation; MCP is the contract between that harness and enterprise systems. A gateway is how that contract is governed rather than left to bespoke glue.
+- **Stateless MCP is service-to-service infrastructure.** The 2026-07-28 revision replaced sessions and server-initiated calls with `_meta` capabilities, `server/discover`, Multi Round-Trip Requests and opt-in extensions. That makes MCP servers ordinary scalable network services — ready for gateways, rate limits, retries and horizontal scale.
+- **The gateway is the control plane, not a proxy afterthought.** Auth, tenant routing, tool scopes, quotas, tracing and release gates happen once at the edge instead of in every agent or every server. That is what makes a tool network auditable enough for production agent autonomy.
+- **Multi-cloud and multi-agent by design.** The same gateway pattern fronts MCP servers on AWS Bedrock, Azure AI Foundry and Vertex AI/Gemini, and connects LangGraph harnesses, A2A agents and MCP Apps without a new integration per host.
+
+> *MCP in 2026 is not a local STDIO bridge; it is the governed tool network under the agent harness.*
+
+---
+
 ## 🧭 What Changed in the Current Spec (2026-07-28)
 
 <details>
